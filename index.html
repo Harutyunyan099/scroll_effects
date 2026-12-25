@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>20 Scroll Effects Pt. 2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="section-dots" id="sectionDots" aria-label="Section navigation"></nav>
+
+  <!-- 1. Sticky Headers (starts immediately on page 1) -->
+  <section class="effect-section first-section" id="effect-01" data-title="01. Sticky Headers">
+    <div class="effect-header">
+      <div class="effect-badge">01 · Sticky Headers</div>
+      <h2 class="section-title">Sticky Headers</h2>
+    </div>
+    <div class="sticky-groups">
+      <div class="group">
+        <div class="sticky-head"><span class="dot g1"></span> Section A</div>
+        <div class="row"><span></span><b>Item A1</b><small>Pinned group header</small></div>
+        <div class="row"><span></span><b>Item A2</b><small>Smooth top offset</small></div>
+        <div class="row"><span></span><b>Item A3</b><small>Clean glass surface</small></div>
+      </div>
+      <div class="group">
+        <div class="sticky-head"><span class="dot g2"></span> Section B</div>
+        <div class="row"><span></span><b>Item B1</b><small>Auto-replaces previous</small></div>
+        <div class="row"><span></span><b>Item B2</b><small>Responsive layout</small></div>
+        <div class="row"><span></span><b>Item B3</b><small>Zero JS required</small></div>
+      </div>
+      <div class="group">
+        <div class="sticky-head"><span class="dot g3"></span> Section C</div>
+        <div class="row"><span></span><b>Item C1</b><small>Modern UI pattern</small></div>
+        <div class="row"><span></span><b>Item C2</b><small>Soft ambient glow</small></div>
+        <div class="row"><span></span><b>Item C3</b><small>Crisp typography</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Footer Reveal -->
+  <section class="effect-section footer-reveal-wrap" id="effect-02" data-title="02. Footer Reveal">
+    <div class="effect-badge">02 · Footer Reveal</div>
+    <div class="reveal-foreground glass-card">
+      <h2>Footer Reveal</h2>
+      <p>Սքրոլ արեք ներքև՝ տեսնելու համար, թե ինչպես է ֆութերը սահուն բացվում։</p>
+    </div>
+    <div class="reveal-footer">
+      <h3>Ready to ship?</h3>
+      <p>Smooth sticky reveal footer with calm ambient gradient.</p>
+    </div>
+  </section>
+
+  <!-- 3. Scale-up Headline -->
+  <section class="effect-section sticky-stage" id="effect-03" data-title="03. Scale-up Headline">
+    <div class="sticky-inner">
+      <div class="effect-badge">03 · Scale-up Headline</div>
+      <h2 class="scale-headline" data-scroll="scale">BIGGER</h2>
+    </div>
+  </section>
+
+  <!-- 4. Card Flip In -->
+  <section class="effect-section sticky-stage" id="effect-04" data-title="04. Card Flip In">
+    <div class="sticky-inner">
+      <div class="effect-badge">04 · Card Flip In</div>
+      <div class="flip-grid" data-scroll="flip">
+        <div class="flip-card card-grad-1">01</div>
+        <div class="flip-card card-grad-2">02</div>
+        <div class="flip-card card-grad-3">03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Skew Scroll -->
+  <section class="effect-section sticky-stage" id="effect-05" data-title="05. Skew Scroll">
+    <div class="sticky-inner">
+      <div class="effect-badge">05 · Skew Scroll</div>
+      <div class="skew-track" data-scroll="skew">
+        <div class="skew-box card-grad-1">Fast</div>
+        <div class="skew-box card-grad-4">Fluid</div>
+        <div class="skew-box card-grad-2">Motion</div>
+        <div class="skew-box card-grad-3">UI</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Expanding Video -->
+  <section class="effect-section sticky-stage" id="effect-06" data-title="06. Expanding Video">
+    <div class="sticky-inner">
+      <div class="effect-badge">06 · Expanding Video</div>
+      <div class="expand-box card-grad-4" data-scroll="expand">
+        <span class="play-btn">▶</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Cards Fan Out -->
+  <section class="effect-section sticky-stage" id="effect-07" data-title="07. Cards Fan Out">
+    <div class="sticky-inner">
+      <div class="effect-badge">07 · Cards Fan Out</div>
+      <div class="fan-stage" data-scroll="fan">
+        <div class="fan-card card-grad-1">A</div>
+        <div class="fan-card card-grad-2">B</div>
+        <div class="fan-card card-grad-3">C</div>
+        <div class="fan-card card-grad-4">D</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Timeline Fill -->
+  <section class="effect-section" id="effect-08" data-title="08. Timeline Fill">
+    <div class="effect-header">
+      <div class="effect-badge">08 · Timeline Fill</div>
+    </div>
+    <div class="timeline" data-scroll="timeline">
+      <div class="timeline-line"><div class="timeline-fill"></div></div>
+      <div class="step"><span></span><div class="glass-card step-card"><h3>Research</h3><p>Discovery &amp; audit</p></div></div>
+      <div class="step"><span></span><div class="glass-card step-card"><h3>Wireframes</h3><p>Structure &amp; flows</p></div></div>
+      <div class="step"><span></span><div class="glass-card step-card"><h3>Visual Design</h3><p>Tokens &amp; motion</p></div></div>
+      <div class="step"><span></span><div class="glass-card step-card"><h3>Handoff</h3><p>Production code</p></div></div>
+    </div>
+  </section>
+
+  <!-- 9. Text Mask Window -->
+  <section class="effect-section sticky-stage" id="effect-09" data-title="09. Text Mask Window">
+    <div class="sticky-inner">
+      <div class="effect-badge">09 · Text Mask Window</div>
+      <div class="mask-text" data-scroll="mask">SCROLL</div>
+    </div>
+  </section>
+
+  <!-- 10. Zigzag Slide-in -->
+  <section class="effect-section" id="effect-10" data-title="10. Zigzag Slide-in">
+    <div class="effect-header">
+      <div class="effect-badge">10 · Zigzag Slide-in</div>
+    </div>
+    <div class="zigzag-list" data-scroll="zigzag">
+      <div class="zig-item left card-grad-1">Step 01 — Left</div>
+      <div class="zig-item right card-grad-2">Step 02 — Right</div>
+      <div class="zig-item left card-grad-3">Step 03 — Left</div>
+      <div class="zig-item right card-grad-4">Step 04 — Right</div>
+    </div>
+  </section>
+
+  <!-- 11. Pinned Phone -->
+  <section class="effect-section phone-section" id="effect-11" data-title="11. Pinned Phone">
+    <div class="effect-header">
+      <div class="effect-badge">11 · Pinned Phone</div>
+    </div>
+    <div class="phone-layout">
+      <div class="phone-steps">
+        <article class="glass-card"><h3>Feature 1</h3><p>Instant scroll sync across breakpoints.</p></article>
+        <article class="glass-card"><h3>Feature 2</h3><p>Dynamic screen state transitions.</p></article>
+        <article class="glass-card"><h3>Feature 3</h3><p>Zero layout shift on mobile &amp; desktop.</p></article>
+      </div>
+      <div class="phone-sticky">
+        <div class="phone-frame" data-scroll="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen" id="phoneScreen">1</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. 3D Tilt Flatten -->
+  <section class="effect-section sticky-stage" id="effect-12" data-title="12. 3D Tilt Flatten">
+    <div class="sticky-inner">
+      <div class="effect-badge">12 · 3D Tilt Flatten</div>
+      <div class="tilt-grid" data-scroll="tilt">
+        <div class="tile card-grad-1"></div>
+        <div class="tile card-grad-2"></div>
+        <div class="tile card-grad-3"></div>
+        <div class="tile card-grad-4"></div>
+        <div class="tile card-grad-1"></div>
+        <div class="tile card-grad-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Section Dots -->
+  <section class="effect-section center-box" id="effect-13" data-title="13. Section Dots">
+    <div class="effect-badge">13 · Section Dots</div>
+    <h2 class="section-title">Section Dots Navigation</h2>
+    <p class="section-sub">Նայեք էջի աջ եզրին՝ ակտիվ բաժինը ավտոմատ լուսավորվում է։</p>
+  </section>
+
+  <!-- 14. Letter Spread -->
+  <section class="effect-section sticky-stage" id="effect-14" data-title="14. Letter Spread">
+    <div class="sticky-inner">
+      <div class="effect-badge">14 · Letter Spread</div>
+      <h2 class="spread-text" data-scroll="spread">SPREAD</h2>
+    </div>
+  </section>
+
+  <!-- 15. Depth Tunnel -->
+  <section class="effect-section sticky-stage" id="effect-15" data-title="15. Depth Tunnel">
+    <div class="sticky-inner">
+      <div class="effect-badge">15 · Depth Tunnel</div>
+      <div class="tunnel" data-scroll="tunnel">
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. Sticky CTA -->
+  <section class="effect-section cta-section" id="effect-16" data-title="16. Sticky CTA">
+    <div class="effect-header">
+      <div class="effect-badge">16 · Sticky CTA</div>
+    </div>
+    <div class="cta-card glass-card">
+      <h2>Build faster interfaces</h2>
+      <p>Scroll through the card to keep the action bar pinned smoothly at the bottom.</p>
+      <div class="sticky-cta-bar">
+        <span>20 Scroll Effects Pack</span>
+        <button type="button">Get started</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17. Scrub Sequence -->
+  <section class="effect-section sticky-stage" id="effect-17" data-title="17. Scrub Sequence">
+    <div class="sticky-inner">
+      <div class="effect-badge">17 · Scrub Sequence</div>
+      <div class="cube-wrap">
+        <div class="cube" id="scrubCube">
+          <div class="face front card-grad-1">F</div>
+          <div class="face back card-grad-2">B</div>
+          <div class="face right card-grad-3">R</div>
+          <div class="face left card-grad-4">L</div>
+          <div class="face top card-grad-1">T</div>
+          <div class="face bottom card-grad-2">D</div>
+        </div>
+      </div>
+      <p class="frame-counter" id="frameCounter">frame 1 / 120</p>
+    </div>
+  </section>
+
+  <!-- 18. Scatter Gallery -->
+  <section class="effect-section sticky-stage" id="effect-18" data-title="18. Scatter Gallery">
+    <div class="sticky-inner">
+      <div class="effect-badge">18 · Scatter Gallery</div>
+      <div class="scatter-grid" data-scroll="scatter">
+        <div class="sc-item card-grad-1">1</div>
+        <div class="sc-item card-grad-2">2</div>
+        <div class="sc-item card-grad-3">3</div>
+        <div class="sc-item card-grad-4">4</div>
+        <div class="sc-item card-grad-1">5</div>
+        <div class="sc-item card-grad-2">6</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 19. Collapsing Strips -->
+  <section class="effect-section" id="effect-19" data-title="19. Collapsing Strips">
+    <div class="effect-header">
+      <div class="effect-badge">19 · Collapsing Strips</div>
+    </div>
+    <div class="strips" data-scroll="strips">
+      <div class="strip card-grad-1"><span>01 Discover</span></div>
+      <div class="strip card-grad-2"><span>02 Design</span></div>
+      <div class="strip card-grad-3"><span>03 Build</span></div>
+      <div class="strip card-grad-4"><span>04 Launch</span></div>
+    </div>
+  </section>
+
+  <!-- 20. Zoom-out Grid -->
+  <section class="effect-section sticky-stage" id="effect-20" data-title="20. Zoom-out Grid">
+    <div class="sticky-inner">
+      <div class="effect-badge">20 · Zoom-out Grid</div>
+      <div class="zoom-grid" data-scroll="zoomgrid">
+        <div class="z-card card-grad-1"></div>
+        <div class="z-card card-grad-2"></div>
+        <div class="z-card card-grad-3"></div>
+        <div class="z-card card-grad-4"></div>
+        <div class="z-card card-grad-2"></div>
+        <div class="z-card card-grad-1"></div>
+        <div class="z-card card-grad-3"></div>
+        <div class="z-card card-grad-4"></div>
+        <div class="z-card card-grad-1"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
